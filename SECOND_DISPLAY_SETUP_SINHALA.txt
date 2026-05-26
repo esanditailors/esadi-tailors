@@ -1,0 +1,29 @@
+SECOND DISPLAY / TV OUTPUT SETUP
+================================
+
+Meka hadala thiyenne PC main screen eke system eka open wenna, TV/second monitor eke order display eka auto full screen open wenna.
+
+Use this file:
+START_SYSTEM_AND_TV_SECOND_DISPLAY.bat
+
+Default setup:
+- Main monitor = left / primary
+- TV or second monitor = right side
+- TV position = 1920,0
+
+TV eka left side eke nam:
+1. START_SYSTEM_AND_TV_SECOND_DISPLAY.bat right click > Edit
+2. TV_POS_X=1920 line eka TV_POS_X=-1920 karanna
+3. Save karala double click karanna
+
+TV size different nam:
+TV_WIDTH=1920
+TV_HEIGHT=1080
+values wenas karanna puluwan.
+
+Auto startup:
+INSTALL_SECOND_DISPLAY_AUTO_STARTUP.bat double click karanna.
+Remove karanna:
+REMOVE_SECOND_DISPLAY_AUTO_STARTUP.bat double click karanna.
+
+Kiosk/fullscreen TV browser close karanna: Alt + F4

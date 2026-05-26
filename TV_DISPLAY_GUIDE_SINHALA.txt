@@ -1,0 +1,28 @@
+Esadi Tailors - TV Display Guide
+
+TV display open karanna URL eka:
+http://COMPUTER-IP:5000/tv
+
+Example:
+http://192.168.1.10:5000/tv
+
+TV ekata ganna krama:
+1) Smart TV browser eken above URL eka open karanna.
+2) TV eka computer ekata HDMI cable eken connect karala, browser eka /tv page eke full screen (F11) karanna.
+3) Chromecast / wireless display use karala browser tab eka TV ekata cast karanna.
+
+Me display eka auto refresh wenawa 15 seconds walin.
+Computer eke server eka run wela thiyenna one.
+Phone/TV/Computer same Wi-Fi eke thiyenna one.
+
+Normal app URL:
+http://COMPUTER-IP:5000
+
+TV Display URL:
+http://COMPUTER-IP:5000/tv
+
+Auto-start TV Display URL:
+http://127.0.0.1:5000/tv-auto
+
+PC eka on weddi TV display auto open karanna:
+INSTALL_TV_DISPLAY_AUTO_STARTUP.bat double click karanna.

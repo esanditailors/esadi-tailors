@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: esadi-tailors
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --workers 1 --threads 4 --timeout 120
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ADMIN_USERNAME
+        value: admin
+      - key: ADMIN_PASSWORD
+        value: change-this-password
+      - key: ESADI_DB_PATH
+        value: /var/data/esadi_tailors.db
+    disk:
+      name: esadi-tailors-data
+      mountPath: /var/data
+      sizeGB: 1

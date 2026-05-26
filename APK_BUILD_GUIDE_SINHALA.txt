@@ -1,0 +1,15 @@
+ANDROID APK GUIDE
+=================
+
+Easy mobile method:
+Online URL eka Android Chrome eken open karala menu > Install App / Add to Home Screen select karanna. Meka PWA app wage weda karanawa.
+
+Actual APK build karanna:
+1. android_webview_source/EsadiTailorsWebView folder eka Android Studio walin open karanna.
+2. app/src/main/java/com/esaditailors/app/MainActivity.java file eke APP_URL eka oyage online system URL ekata wenas karanna.
+   Example: https://aruna1991.pythonanywhere.com
+3. Android Studio > Build > Build APK(s) click karanna.
+4. APK file eka generate wenawa.
+
+Important:
+PC local URL 127.0.0.1 APK ekata danna epa. Phone eke 127.0.0.1 kiyanna phone eka nisai. APK ekata online URL eka danna one.

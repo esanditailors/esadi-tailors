@@ -1,0 +1,19 @@
+ESADI TAILORS - TV DISPLAY LIVE UPDATE FIX
+
+Meka fix karapu dewal:
+1. TV Display eka dan seconds 5kata warak live API eken latest data gannawa.
+2. Browser/service-worker cache walin old TV page eka pennana issue eka block kara.
+3. /tv-auto, /tv-display, /api/tv-data routes walata no-cache headers add kara.
+4. PC eke old server process ekak port 5000 use karanawanam, START_ESADI_TAILORS_TV_DISPLAY.bat eka eka close karala new server eka start karanawa.
+5. TV browser eka separate profile ekakin open wenawa, nisa old Chrome cache/session issue adu wenawa.
+
+Run karanna:
+1. Old TV window eka close karanna. Kiosk fullscreen nam Alt + F4 press karanna.
+2. START_ESADI_TAILORS_TV_DISPLAY.bat double-click karanna.
+3. TV Display page eke top-right corner eke "Updated HH:MM:SS" wage pennanawanam live update wada.
+4. Order/status change karama seconds 5k athulatha TV display eke update wenna one.
+
+Important:
+- TV display eka active/pending orders witharai pennanawa. Status eka Delivered karoth order eka active list eken ayin wenawa, delivered count eka update wenawa.
+- Income/payment amounts TV display eke intentionally hidden.
+- App eka online PythonAnywhere/Render eke run karanawanam, updated files tika hosting ekatath upload/redeploy karanna one.

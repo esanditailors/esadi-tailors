@@ -1,0 +1,29 @@
+CUSTOMER + SALES LIVE UPDATE FIX
+================================
+
+Meka aluth fix eka:
+
+1. Customers page eka dan 5 seconds walata warak API eken direct table update wenawa.
+   API: /api/customers-live-data
+
+2. Orders/Sales table eka dan 5 seconds walata warak API eken direct update wenawa.
+   API: /api/orders-live-data
+
+3. Sales Dashboard / Customer TV Display API fetch headers no-cache karala thiyenawa.
+   API: /api/tv-display-data
+
+4. Browser/PWA cache issue eka adu karanna app.js version eka bump kala.
+   static/app.js?v=role-table-live-v4
+
+5. Sales user ta delete links pennanne naha. Admin user ta witharai delete links pennanne.
+
+PythonAnywhere/GitHub update karana widiya:
+- Me zip eke files tika GitHub repo ekata upload/commit karanna.
+- PythonAnywhere console eke project folder ekata gihilla git pull origin main karanna.
+- PythonAnywhere Web tab eke Reload button eka click karanna.
+- Browser/App eke hard refresh ekak karanna. Mobile nam old app icon eka close karala aye open karanna.
+
+Check karanna:
+- Admin eken new customer/order ekak add karanna.
+- Sales login page eke /sales-dashboard or /orders open karala 5 seconds athule update wenawada balanna.
+- Customer login page eke TV display open karala 5 seconds athule update wenawada balanna.

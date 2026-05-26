@@ -1,0 +1,23 @@
+SYSTEM LIVE UPDATE FIX - SINHALA
+================================
+
+Meka add karapu fix eka:
+
+1. Dashboard / Orders / Customers / Measurements / Payments / Reminders pages 5 seconds walin live check wenawa.
+2. Data change ekak thibunoth page eka auto reload wela aluth data pennanawa.
+3. Form ekak fill karana welawata auto reload pause wenawa, e nisa type karapu data nathi wenne ne.
+4. Browser/PWA cache walin old data pennana issue eka adu karanna no-cache headers add kara.
+5. Service worker cache version eka update kara, static/app.js live version eka load wenawa.
+
+Use karana widiya:
+
+1. Old server/window close karanna.
+2. Me updated folder/ZIP eka upload or extract karanna.
+3. START_ESADI_TAILORS.bat or START_ESADI_TAILORS_TV_DISPLAY.bat run karanna.
+4. Browser eke Ctrl + F5 karala page eka refresh karanna.
+5. Dashboard/Orders/Payments page wala "Live update: ON" kiyala pennanawa nam fix eka working.
+
+Note:
+- Add/Edit forms wala live reload intentionally active naha.
+- Payments page eke form fill karanawanam auto refresh pause wenawa.
+- Data change ekak wena device ekakin add/update karoth 5 seconds athulatha current system page eka refresh wenawa.

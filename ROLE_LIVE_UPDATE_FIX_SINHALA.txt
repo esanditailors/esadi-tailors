@@ -1,0 +1,13 @@
+Esadi Tailors - Role Live Update Fix
+
+Fix karapu dewal:
+1. Admin, Sales, Customer/TV display role තුනම same shared database + same live API eken data refresh wenawa.
+2. Sales Dashboard refresh time eka 10 seconds idan 5 seconds walata haduwa.
+3. Sales/Customer/TV display pages walatath old browser/PWA cache clear karana code eka add kara. Kalin admin page eka load weddi app.js cache clear una, eth TV style pages wala app.js load une nathi nisa old data penna puluwan.
+4. Dashboard/Orders/Payments/Measurements/Reminders pages no-cache widiyata thiyenawa.
+
+Use karanna:
+- PythonAnywhere/GitHub eke old files replace karanna.
+- Browser eke hard refresh karanna: Ctrl + F5.
+- Phone/TV eke old installed app shortcut thiyenawanam remove karala ayeth open karanna.
+- Test: admin eken order ekak add/edit karala sales-dashboard saha customer/TV display eka 5 seconds athule update wenawada balanna.

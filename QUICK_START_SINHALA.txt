@@ -1,0 +1,30 @@
+ESADI TAILORS MODERN LIVE PRO - QUICK START
+===========================================
+
+Default users:
+Admin    : admin / admin123
+Sales    : sales / sales123
+Customer : customer / customer123
+
+Role access:
+Admin    - Full dashboard, income, settings, delete.
+Sales    - Customers, measurements, orders, payments, reminders. Income dashboard hidden.
+Customer - TV/order display only.
+
+Run on PC:
+1. ZIP eka extract karanna.
+2. START_ESADI_TAILORS.bat double click karanna.
+3. Browser open unama login karanna.
+
+System + TV second display:
+1. TV/monitor eka HDMI walin connect karanna.
+2. Windows Display Settings > Extend these displays select karanna.
+3. TV eka main monitor right side eke thiyenawanam START_SYSTEM_AND_TV_SECOND_DISPLAY.bat double click karanna.
+4. TV eka left side eke thiyenawanam BAT file eka right click > Edit > TV_POS_X=-1920 karanna.
+5. PC on weddi auto run ona nam INSTALL_SECOND_DISPLAY_AUTO_STARTUP.bat double click karanna.
+
+TV output URL:
+http://127.0.0.1:5000/tv-auto
+
+Live update:
+System, Sales, Customer/TV screens seconds 5kata warak latest data check karanawa.

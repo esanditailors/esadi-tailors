@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -e
+python -m pip install -r requirements.txt
+gunicorn app:app --workers 1 --threads 4 --timeout 120 --bind 0.0.0.0:${PORT:-5000}

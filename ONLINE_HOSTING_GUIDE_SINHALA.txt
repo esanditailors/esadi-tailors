@@ -1,0 +1,66 @@
+ESADI TAILORS - ONLINE HOST READY GUIDE
+======================================
+
+Meka online hosting walata ready karapu version eka.
+Computer eka off unath phone/iPhone walin app eka use karanna online hosting ekakata deploy karanna one.
+
+Important security:
+-------------------
+1. Online deploy karanna kalin ADMIN_PASSWORD eka strong password ekakata wenas karanna.
+2. Default login:
+   username: admin
+   password: admin123
+3. Hosting service eke Environment Variables walata mewa danna:
+   SECRET_KEY = long random text ekak
+   ADMIN_USERNAME = admin
+   ADMIN_PASSWORD = oyage strong password eka
+   ESADI_DB_PATH = /var/data/esadi_tailors.db
+
+Generic hosting settings:
+-------------------------
+Build Command:
+  pip install -r requirements.txt
+
+Start Command:
+  gunicorn app:app --workers 1 --threads 4 --timeout 120
+
+Python app entry:
+  app:app
+
+Database:
+---------
+Meka SQLite database ekak use karanawa.
+Online hosting waladi database data save wela thiyenna persistent disk/storage enable karanna.
+ESADI_DB_PATH eka persistent disk path ekakata set karanna.
+Example:
+  /var/data/esadi_tailors.db
+
+Deploy step idea:
+-----------------
+1. ZIP eka extract karanna.
+2. Files tika GitHub repo ekakata upload karanna, nathnam hosting service eke direct upload karanna.
+3. Python Web Service ekak create karanna.
+4. Build Command saha Start Command danna.
+5. Environment Variables tika add karanna.
+6. Deploy karanna.
+7. Hosting URL eka labunama phone/iPhone browser eken open karanna.
+8. Safari/Chrome menu walin Add to Home Screen / Install App karanna.
+
+PWA/iPhone:
+-----------
+iPhone walata Safari eken URL eka open karala Share > Add to Home Screen karanna.
+Android walata Chrome eken menu > Install App / Add to Home Screen karanna.
+
+Included deployment files:
+--------------------------
+- Procfile
+- wsgi.py
+- start.sh
+- render.yaml
+- .env.example
+- requirements.txt with gunicorn
+
+Note:
+-----
+Mata oyage hosting account/password access nathi nisa direct online deploy karanna ba.
+Meka deploy ready package eka. Hosting account eka dunnama / screen eka pennuwama next steps kiyanna puluwan.
